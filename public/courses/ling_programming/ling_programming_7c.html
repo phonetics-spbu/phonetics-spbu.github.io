@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Работа с внешними инструментами</title>
+    <style>
+        .chapter-content {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        .note {
+            background: #f8f9fa;
+            padding: 10px;
+            border-left: 3px solid #3498db;
+        }
+    </style>
+    <link href="styles/syntax_highlight.css" rel="stylesheet">
+    <base target="_blank">
+</head>
+
+<body>
+    <div class="chapter-content">
+
+    <p class="note">
+        <a target="_blank"
+                       href="https://docs.google.com/presentation/d/12v_88OePuYMlc67MqZ4mU4h26Db8bXQ-">Презентация</a>
+         (<a target="_blank"
+                       href="courses/asr/pdf/ASR_2_features.pdf">pdf</a>)
+    </p>
+    <p><a href="#/course/python_textbook/chapter/9">Теория по SciPy</a></p>
+    <p>
+        <b>Задание (в классе и дома):</b>
+        <ol>
+            <li>Написать функции для перевода из герц в мелы и обратно.</li>
+            <li>Написать функцию для вычисления MFCC, которая принимает на вход сигнал в виде numpy-массива,
+                длину и шаг окна, количество мел-фильтров, их верхнюю и нижнюю границу и количество коэффициентов,
+                а возвращает двумерный массив с коэффициентами MFCC.
+                Функция должна:
+                <ol>
+                    <li>Разбивать сигнал на фреймы</li>
+                    <li>Вычислять каждому фрейму спектр Фурье (добив нулями до нужной степени двойки и умножив на оконную функцию)</li>
+                    <li>Каждый спектр разбивать на равные мел-полосы, используя функции из задания 1 и 
+                        <a href="https://numpy.org/devdocs/user/absolute_beginners.html#indexing-and-slicing">индексацию numpy</a>
+                    </li>
+                    <li>Вычислять взвешенную сумму отсчётов в каждой полосе, используя треугольное окно</li>
+                    <li>Брать (десятичный) логарифм полученных чисел и применять
+                    <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.fft.dct.html">дискретное косинусное преобразование</a></li>
+                </ol>
+            </li>
+        </ol>
+    </p>
+    <p>
+        <b>Дедлайн:</b> 10.12.2026 14:20
+    </p>
+    </div>
+
+</body>
+</html>

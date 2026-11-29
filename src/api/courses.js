@@ -235,6 +235,7 @@ const coursesData = [
             { id: 7, title: "Библиотека Parselmouth. Часть 2", filename: "ling_programming_7.html" },
             { id: 8, title: "Работа с фонетической транскрипцией", filename: "ling_programming_7a.html" },
             { id: 9, title: "Работа с внешними инструментами", filename: "ling_programming_7b.html" },
+            { id: 10, title: "Мел-кепстральные коэффициенты", filename: "ling_programming_7c.html" },
             // { id: 8, title: "Автокорреляция", filename: "ling_programming_8.html" },
             // { id: 9, title: "Практика: определение интонационных характеристик высказывания", filename: "ling_programming_9.html" },
             // { id: 10, title: "Токенизация и лемматизация. Морфологический анализ", filename: "ling_programming_10.html" },
