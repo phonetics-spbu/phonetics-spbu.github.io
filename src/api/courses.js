@@ -135,6 +135,7 @@ const coursesData = [
             // { id: 11, title: "Производные F0", filename: "signal_proc_mag_11.html" },
             { id: 12, title: "Классификация мелодических контуров", filename: "signal_proc_mag_12.html" },
             { id: 13, title: "Работа с формантными значениями", filename: "signal_proc_mag_12a.html" },
+            { id: 14, title: "Формантные локусы", filename: "signal_proc_mag_12b.html" },
             // { id: 13, title: "Обработка микропросодических явлений", filename: "signal_proc_mag_13.html" },
             // { id: 14, title: "Практикум по прикладным задачам", filename: "signal_proc_mag_14.html" },
         ]
@@ -199,7 +200,7 @@ const coursesData = [
             { id: 12, title: "Функции", filename: "python_genling_bac_10.html" },
             { id: 13, title: "Функции II", filename: "python_genling_bac_11.html" },
             // { id: 14, title: "Отладка и тестирование", filename: "python_genling_bac_12.html" },
-            // { id: 15, title: "Практика по первому семестру", filename: "python_genling_bac_13.html" },
+            { id: 15, title: "Практика по первому семестру", filename: "python_genling_bac_13.html" },
             // { id: 16, title: "Материалы к зачёту", filename: "python_genling_bac_14.html" },
             // { id: 17, title: "Построение графиков в Matplotlib", filename: "python_genling_bac_15.html" },
             // { id: 18, title: "Регулярные выражения", filename: "python_genling_bac_16.html" },
